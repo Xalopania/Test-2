@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Originium Vein",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert",
+      "Hill"
+    ],
+    "production": 1,
+    "revealedBy": "Early Originium Studies",
+    "improvedBy": [
+      "Mine"
+    ]
+  },
+  {
+    "name": "Iron",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Tundra"
+    ],
+    "production": 1,
+    "revealedBy": "Basic Metallurgy",
+    "improvedBy": [
+      "Mine"
+    ]
+  },
+  {
+    "name": "Coal",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains"
+    ],
+    "production": 1,
+    "revealedBy": "Industrial Engineering",
+    "improvedBy": [
+      "Mine"
+    ]
+  },
+  {
+    "name": "Rare Earth Elements",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "science": 1,
+    "revealedBy": "Advanced Manufacturing",
+    "improvedBy": [
+      "Mine"
+    ]
+  },
+  {
+    "name": "Medicinal Herbs",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Forest",
+      "Jungle"
+    ],
+    "food": 1,
+    "revealedBy": "Modern Medicine",
+    "improvedBy": [
+      "Camp"
+    ]
+  },
+  {
+    "name": "Fine Textiles",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "gold": 1,
+    "revealedBy": "Industrial Engineering",
+    "improvedBy": [
+      "Trading Post"
+    ]
+  },
+  {
+    "name": "Wild Berries",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Forest"
+    ],
+    "food": 1,
+    "improvedBy": [
+      "Camp"
+    ]
+  }
+]

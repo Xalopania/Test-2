@@ -1,0 +1,182 @@
+[
+  {
+    "columnNumber": 0,
+    "era": "Early Terra",
+    "techCost": 20,
+    "buildingCost": 40,
+    "wonderCost": 100,
+    "techs": [
+      {
+        "name": "Survival and Agriculture",
+        "row": 0,
+        "cost": 20,
+        "quote": "Stable settlements begin with reliable food and shared knowledge."
+      },
+      {
+        "name": "Basic Metallurgy",
+        "row": 1,
+        "cost": 20,
+        "quote": "The first workshops transform local materials into durable tools."
+      },
+      {
+        "name": "Early Originium Studies",
+        "row": 2,
+        "cost": 25,
+        "quote": "The study of Originium begins to reshape Terra's understanding of the natural world."
+      }
+    ]
+  },
+  {
+    "columnNumber": 1,
+    "era": "Industrial Terra",
+    "techCost": 55,
+    "buildingCost": 90,
+    "wonderCost": 220,
+    "techs": [
+      {
+        "name": "Industrial Engineering",
+        "row": 0,
+        "cost": 55,
+        "prerequisites": [
+          "Basic Metallurgy"
+        ],
+        "quote": "Mechanized production changes the scale of construction."
+      },
+      {
+        "name": "Originium Processing",
+        "row": 1,
+        "cost": 60,
+        "prerequisites": [
+          "Early Originium Studies",
+          "Basic Metallurgy"
+        ],
+        "quote": "More controlled processing makes Originium useful to a wider range of industries."
+      },
+      {
+        "name": "Modern Medicine",
+        "row": 2,
+        "cost": 55,
+        "prerequisites": [
+          "Survival and Agriculture",
+          "Early Originium Studies"
+        ],
+        "quote": "Medical institutions develop new methods to care for Terra's people."
+      }
+    ]
+  },
+  {
+    "columnNumber": 2,
+    "era": "Modern Terra",
+    "techCost": 110,
+    "buildingCost": 150,
+    "wonderCost": 360,
+    "techs": [
+      {
+        "name": "Advanced Manufacturing",
+        "row": 0,
+        "cost": 110,
+        "prerequisites": [
+          "Industrial Engineering"
+        ],
+        "quote": "Large-scale manufacturing supports increasingly complex infrastructure."
+      },
+      {
+        "name": "Originium Engineering",
+        "row": 1,
+        "cost": 120,
+        "prerequisites": [
+          "Originium Processing",
+          "Industrial Engineering"
+        ],
+        "quote": "Originium engineering becomes a central part of modern industry."
+      },
+      {
+        "name": "Telecommunications",
+        "row": 2,
+        "cost": 105,
+        "prerequisites": [
+          "Industrial Engineering"
+        ],
+        "quote": "Reliable communication links distant cities and institutions."
+      }
+    ]
+  },
+  {
+    "columnNumber": 3,
+    "era": "Advanced Terra",
+    "techCost": 190,
+    "buildingCost": 230,
+    "wonderCost": 520,
+    "techs": [
+      {
+        "name": "Advanced Computing",
+        "row": 0,
+        "cost": 190,
+        "prerequisites": [
+          "Telecommunications",
+          "Advanced Manufacturing"
+        ],
+        "quote": "Computing systems accelerate research and administration."
+      },
+      {
+        "name": "Autonomous Systems",
+        "row": 1,
+        "cost": 205,
+        "prerequisites": [
+          "Advanced Computing",
+          "Originium Engineering"
+        ],
+        "quote": "Automation expands the capabilities of industrial and civic infrastructure."
+      },
+      {
+        "name": "Advanced Medical Sciences",
+        "row": 2,
+        "cost": 190,
+        "prerequisites": [
+          "Modern Medicine",
+          "Advanced Computing"
+        ],
+        "quote": "Medical research reaches new levels of precision and coordination."
+      }
+    ]
+  },
+  {
+    "columnNumber": 4,
+    "era": "Future Terra",
+    "techCost": 300,
+    "buildingCost": 340,
+    "wonderCost": 760,
+    "techs": [
+      {
+        "name": "Advanced Energy Systems",
+        "row": 0,
+        "cost": 300,
+        "prerequisites": [
+          "Autonomous Systems",
+          "Originium Engineering"
+        ],
+        "quote": "New energy systems promise greater efficiency and resilience."
+      },
+      {
+        "name": "Artificial Intelligence",
+        "row": 1,
+        "cost": 320,
+        "prerequisites": [
+          "Advanced Computing",
+          "Autonomous Systems"
+        ],
+        "quote": "Machine intelligence becomes an important tool for complex planning."
+      },
+      {
+        "name": "Frontier Research",
+        "row": 2,
+        "cost": 330,
+        "prerequisites": [
+          "Advanced Medical Sciences",
+          "Advanced Energy Systems"
+        ],
+        "quote": "Terra's institutions turn toward questions once considered beyond reach."
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Surtr's Immortality",
+    "unitTypes": [
+      "Melee"
+    ],
+    "uniques": [
+      "[+100]% Strength"
+    ],
+    "civilopediaText": [
+      "A temporary surge of power. Surtr gains a major Strength bonus while this status lasts.",
+      "The status lasts five turns. Its expiration is configured to trigger Surtr's removal."
+    ],
+    "icon": "promotionShock",
+    "innerColor": [
+      0.85,
+      0.25,
+      0.12
+    ],
+    "outerColor": [
+      0.25,
+      0.08,
+      0.08
+    ]
+  }
+]

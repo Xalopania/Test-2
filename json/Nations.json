@@ -1,0 +1,330 @@
+[
+  {
+    "name": "Victoria",
+    "leaderName": "The Victorian Crown",
+    "adjective": [
+      "Victorian"
+    ],
+    "startBias": [],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Victoria stands at the crossroads of tradition, industry, and political change. Its future will be shaped by the strength of its institutions and the ambitions of its people.",
+    "startIntroPart2": "Lead Victoria through a changing Terra, balancing industrial growth, diplomacy, and the demands of power.",
+    "declaringWar": "Victoria will not surrender its interests without a contest.",
+    "attacked": "Victoria remembers this aggression.",
+    "defeated": "The Crown may fall, but Victoria's history is not finished.",
+    "introduction": "Victoria welcomes your delegation. State your purpose.",
+    "neutralHello": "You have the attention of Victoria.",
+    "neutralLetsHearIt": [
+      "Speak plainly.",
+      "What does your delegation propose?"
+    ],
+    "neutralNo": [
+      "Victoria cannot accept.",
+      "That proposal is unsuitable."
+    ],
+    "neutralYes": [
+      "An agreement may be reached.",
+      "Victoria accepts."
+    ],
+    "hateHello": "You have tested Victoria's patience.",
+    "hateLetsHearIt": [
+      "Make your case.",
+      "We are listening, for now."
+    ],
+    "hateNo": [
+      "Absolutely not.",
+      "Victoria refuses."
+    ],
+    "hateYes": [
+      "Very well.",
+      "We accept these terms."
+    ],
+    "afterPeace": "May this peace serve the stability of Terra.",
+    "tradeRequest": "Victoria proposes an exchange beneficial to both parties.",
+    "outerColor": [
+      0.25,
+      0.16,
+      0.12
+    ],
+    "innerColor": [
+      0.82,
+      0.68,
+      0.42
+    ],
+    "cities": [
+      "Londinium",
+      "Dublin",
+      "Manchester",
+      "Birmingham",
+      "Edinburgh",
+      "Glasgow"
+    ],
+    "uniqueName": "Industrial Legacy",
+    "uniqueText": "Victoria benefits from established industry and civic infrastructure.",
+    "uniques": [
+      "[+1 Production] [in all cities]"
+    ]
+  },
+  {
+    "name": "Ursus",
+    "leaderName": "The Ursus Throne",
+    "adjective": [
+      "Ursine"
+    ],
+    "startBias": [],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Ursus is a vast power whose history has been shaped by expansion, hardship, and formidable institutions.",
+    "startIntroPart2": "Guide Ursus through the trials of Terra and determine what kind of power it will become.",
+    "declaringWar": "Ursus has made its decision. Prepare yourselves.",
+    "attacked": "The Empire will answer this affront.",
+    "defeated": "Ursus has endured calamities before. Its story continues.",
+    "introduction": "You stand before the representatives of Ursus.",
+    "neutralHello": "The Empire acknowledges your presence.",
+    "neutralLetsHearIt": [
+      "Proceed.",
+      "We are listening."
+    ],
+    "neutralNo": [
+      "The proposal is rejected.",
+      "Ursus will not agree."
+    ],
+    "neutralYes": [
+      "The Empire agrees.",
+      "Accepted."
+    ],
+    "hateHello": "Your presence is unwelcome.",
+    "hateLetsHearIt": [
+      "Speak.",
+      "Make this brief."
+    ],
+    "hateNo": [
+      "Rejected.",
+      "Never."
+    ],
+    "hateYes": [
+      "So be it.",
+      "We accept, provisionally."
+    ],
+    "afterPeace": "Let this settlement hold.",
+    "tradeRequest": "Ursus offers terms for an exchange.",
+    "outerColor": [
+      0.32,
+      0.12,
+      0.15
+    ],
+    "innerColor": [
+      0.78,
+      0.72,
+      0.68
+    ],
+    "cities": [
+      "Chernobog",
+      "Dva",
+      "Kiyov",
+      "Yekaterina",
+      "Zlatoust",
+      "Krasnoyarsk"
+    ],
+    "uniqueName": "Imperial Granaries",
+    "uniqueText": "Ursus gains additional food from its large, organized settlements.",
+    "uniques": [
+      "[+1 Food] [in all cities]"
+    ]
+  },
+  {
+    "name": "Columbia",
+    "leaderName": "The Columbian Administration",
+    "adjective": [
+      "Columbian"
+    ],
+    "startBias": [],
+    "preferredVictoryType": "Science",
+    "startIntroPart1": "Columbia is a young and ambitious nation driven by research, enterprise, and rapid industrial development.",
+    "startIntroPart2": "Lead Columbia as it competes to shape the technological and economic future of Terra.",
+    "declaringWar": "Columbia will defend its interests and its future.",
+    "attacked": "You have endangered more than a diplomatic relationship.",
+    "defeated": "Columbia's ambitions cannot be erased so easily.",
+    "introduction": "Welcome. Columbia is interested in practical cooperation.",
+    "neutralHello": "Good to see you. What brings you here?",
+    "neutralLetsHearIt": [
+      "Let's discuss the details.",
+      "We're listening."
+    ],
+    "neutralNo": [
+      "That doesn't work for us.",
+      "We'll have to decline."
+    ],
+    "neutralYes": [
+      "That sounds workable.",
+      "Agreed."
+    ],
+    "hateHello": "This meeting is unlikely to be productive.",
+    "hateLetsHearIt": [
+      "Make it quick.",
+      "Go on."
+    ],
+    "hateNo": [
+      "Not a chance.",
+      "We refuse."
+    ],
+    "hateYes": [
+      "Fine. We have an agreement.",
+      "Accepted."
+    ],
+    "afterPeace": "Let's make this peace productive.",
+    "tradeRequest": "Columbia proposes a mutually beneficial commercial arrangement.",
+    "outerColor": [
+      0.12,
+      0.25,
+      0.48
+    ],
+    "innerColor": [
+      0.83,
+      0.83,
+      0.88
+    ],
+    "cities": [
+      "Siesta",
+      "Eureka",
+      "Burlington",
+      "New Detroit",
+      "Portland",
+      "Cedar"
+    ],
+    "uniqueName": "Frontier Innovation",
+    "uniqueText": "Columbia invests in research and applied science.",
+    "uniques": [
+      "[+1 Science] [in all cities]"
+    ]
+  },
+  {
+    "name": "Rhodes Island",
+    "leaderName": "Amiya",
+    "adjective": [
+      "Rhodes Island"
+    ],
+    "startBias": [],
+    "preferredVictoryType": "Science",
+    "startIntroPart1": "Rhodes Island is a pharmaceutical and humanitarian organization operating across the fractured lands of Terra.",
+    "startIntroPart2": "Guide Rhodes Island as it builds alliances, advances medical research, and protects the people who depend on it.",
+    "declaringWar": "We have exhausted every other option. Rhodes Island will act.",
+    "attacked": "We will protect our people and our mission.",
+    "defeated": "Our work is not over. We will find another way forward.",
+    "introduction": "I'm Amiya. Rhodes Island is willing to hear you out.",
+    "neutralHello": "It's good to meet you.",
+    "neutralLetsHearIt": [
+      "Please, go ahead.",
+      "I'm listening."
+    ],
+    "neutralNo": [
+      "I'm sorry, but we cannot agree.",
+      "That would compromise our mission."
+    ],
+    "neutralYes": [
+      "We can work with that.",
+      "Agreed."
+    ],
+    "hateHello": "I hoped we could have avoided this.",
+    "hateLetsHearIt": [
+      "What do you need?",
+      "Please be direct."
+    ],
+    "hateNo": [
+      "I cannot accept that.",
+      "No. We have to refuse."
+    ],
+    "hateYes": [
+      "Very well.",
+      "We'll agree to this."
+    ],
+    "afterPeace": "Let's make sure this peace protects ordinary people.",
+    "tradeRequest": "Rhodes Island proposes an exchange that can support both our operations.",
+    "outerColor": [
+      0.1,
+      0.16,
+      0.2
+    ],
+    "innerColor": [
+      0.35,
+      0.75,
+      0.72
+    ],
+    "cities": [
+      "Rhodes Island Landship",
+      "Babel Outpost",
+      "Lungmen Branch",
+      "Kjerag Clinic",
+      "Siesta Clinic"
+    ],
+    "uniqueName": "Mobile Medical Network",
+    "uniqueText": "Rhodes Island turns its support network into a steady source of civic development.",
+    "uniques": [
+      "[+1 Culture] [in all cities]"
+    ]
+  },
+  {
+    "name": "Reunion",
+    "leaderName": "Talulah",
+    "adjective": [
+      "Reunion"
+    ],
+    "startBias": [],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Reunion emerged from the struggles of the Infected, bringing together people whose lives have been shaped by discrimination and conflict.",
+    "startIntroPart2": "Lead Reunion through a fractured Terra and decide whether its future will be defined by reconciliation, survival, or confrontation.",
+    "declaringWar": "Reunion will no longer be ignored.",
+    "attacked": "You leave us no room to retreat.",
+    "defeated": "A movement cannot be judged by one defeat.",
+    "introduction": "I am Talulah. Tell me why you have come.",
+    "neutralHello": "What do you want?",
+    "neutralLetsHearIt": [
+      "Speak.",
+      "I'm listening."
+    ],
+    "neutralNo": [
+      "We cannot accept.",
+      "No."
+    ],
+    "neutralYes": [
+      "Then we have an understanding.",
+      "Agreed."
+    ],
+    "hateHello": "I have little patience for you.",
+    "hateLetsHearIt": [
+      "Make your point.",
+      "Go on."
+    ],
+    "hateNo": [
+      "Never.",
+      "We refuse."
+    ],
+    "hateYes": [
+      "So be it.",
+      "Accepted."
+    ],
+    "afterPeace": "Let this be more than a pause in the fighting.",
+    "tradeRequest": "Reunion proposes an exchange on practical terms.",
+    "outerColor": [
+      0.25,
+      0.12,
+      0.12
+    ],
+    "innerColor": [
+      0.75,
+      0.32,
+      0.24
+    ],
+    "cities": [
+      "Chernobog Outskirts",
+      "Lungmen Safehouse",
+      "Abandoned District",
+      "Northern Camp",
+      "Industrial Refuge"
+    ],
+    "uniqueName": "Community Solidarity",
+    "uniqueText": "Reunion draws strength from resilient communities.",
+    "uniques": [
+      "[+1 Gold] [in all cities]"
+    ]
+  }
+]

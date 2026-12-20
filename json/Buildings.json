@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Settlement Hall",
+    "cost": 40,
+    "food": 1,
+    "requiredTech": "Survival and Agriculture",
+    "cityStrength": 2,
+    "uniques": [
+      "Indicates the city is a capital"
+    ]
+  },
+  {
+    "name": "Originium Research Laboratory",
+    "cost": 90,
+    "science": 2,
+    "maintenance": 1,
+    "requiredTech": "Early Originium Studies"
+  },
+  {
+    "name": "Industrial Workshop",
+    "cost": 100,
+    "production": 2,
+    "maintenance": 1,
+    "requiredTech": "Industrial Engineering"
+  },
+  {
+    "name": "Medical Institute",
+    "cost": 110,
+    "science": 1,
+    "food": 1,
+    "maintenance": 1,
+    "requiredTech": "Modern Medicine"
+  },
+  {
+    "name": "Training Complex",
+    "cost": 100,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Basic Metallurgy"
+  },
+  {
+    "name": "Advanced Research Center",
+    "cost": 180,
+    "science": 3,
+    "maintenance": 2,
+    "requiredTech": "Advanced Computing"
+  }
+]

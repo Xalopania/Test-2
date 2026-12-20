@@ -1,0 +1,244 @@
+[
+  {
+    "name": "Settler",
+    "unitType": "Civilian",
+    "cost": 80,
+    "movement": 2,
+    "strength": 0,
+    "requiredTech": "Survival and Agriculture",
+    "uniques": [
+      "Founds a new city"
+    ]
+  },
+  {
+    "name": "Worker",
+    "unitType": "Civilian",
+    "cost": 50,
+    "movement": 2,
+    "strength": 0,
+    "requiredTech": "Survival and Agriculture",
+    "uniques": [
+      "Can build improvements"
+    ]
+  },
+  {
+    "name": "Merchant",
+    "unitType": "Civilian",
+    "cost": 65,
+    "movement": 2,
+    "strength": 0,
+    "requiredTech": "Industrial Engineering"
+  },
+  {
+    "name": "Terra Guard",
+    "unitType": "Melee",
+    "cost": 40,
+    "movement": 2,
+    "strength": 8,
+    "requiredTech": "Basic Metallurgy"
+  },
+  {
+    "name": "Patrol Scout",
+    "unitType": "Scout",
+    "cost": 35,
+    "movement": 3,
+    "strength": 6,
+    "requiredTech": "Survival and Agriculture"
+  },
+  {
+    "name": "Field Support",
+    "unitType": "Ranged",
+    "cost": 55,
+    "movement": 2,
+    "strength": 6,
+    "rangedStrength": 10,
+    "range": 2,
+    "requiredTech": "Early Originium Studies"
+  },
+  {
+    "name": "Mobile Guard",
+    "unitType": "Mounted",
+    "cost": 75,
+    "movement": 4,
+    "strength": 12,
+    "requiredTech": "Industrial Engineering"
+  },
+  {
+    "name": "Mechanized Support",
+    "unitType": "Armor",
+    "cost": 125,
+    "movement": 3,
+    "strength": 22,
+    "requiredTech": "Advanced Manufacturing",
+    "requiredResource": "Iron"
+  },
+  {
+    "name": "Medical Team",
+    "unitType": "Civilian",
+    "cost": 70,
+    "movement": 2,
+    "strength": 0,
+    "requiredTech": "Modern Medicine",
+    "uniques": [
+      "Can build improvements"
+    ]
+  },
+  {
+    "name": "Amiya",
+    "unitType": "Ranged",
+    "cost": 180,
+    "movement": 3,
+    "strength": 14,
+    "rangedStrength": 20,
+    "range": 2,
+    "requiredTech": "Originium Engineering",
+    "uniqueTo": "Rhodes Island",
+    "uniques": [
+      "Limited to [1] per Civilization"
+    ],
+    "civilopediaText": [
+      "Amiya is a central figure in Rhodes Island's leadership. This unique unit represents her presence as a rare strategic asset."
+    ]
+  },
+  {
+    "name": "Kal'tsit",
+    "unitType": "Melee",
+    "cost": 190,
+    "movement": 3,
+    "strength": 20,
+    "requiredTech": "Advanced Medical Sciences",
+    "uniqueTo": "Rhodes Island",
+    "uniques": [
+      "Limited to [1] per Civilization"
+    ],
+    "civilopediaText": [
+      "Kal'tsit is a physician and senior figure within Rhodes Island. This unique unit represents her strategic and medical expertise."
+    ]
+  },
+  {
+    "name": "Talulah",
+    "unitType": "Melee",
+    "cost": 190,
+    "movement": 3,
+    "strength": 24,
+    "requiredTech": "Advanced Manufacturing",
+    "uniqueTo": "Reunion",
+    "uniques": [
+      "Limited to [1] per Civilization"
+    ],
+    "civilopediaText": [
+      "Talulah is a prominent leader associated with Reunion. This unique unit represents her influence and battlefield presence."
+    ]
+  },
+  {
+    "name": "FrostNova",
+    "unitType": "Ranged",
+    "cost": 180,
+    "movement": 3,
+    "strength": 13,
+    "rangedStrength": 22,
+    "range": 2,
+    "requiredTech": "Originium Engineering",
+    "uniqueTo": "Reunion",
+    "uniques": [
+      "Limited to [1] per Civilization"
+    ],
+    "civilopediaText": [
+      "FrostNova is a notable figure associated with Reunion. This unique unit represents her exceptional capabilities."
+    ]
+  },
+  {
+    "name": "Saria",
+    "unitType": "Melee",
+    "cost": 190,
+    "movement": 2,
+    "strength": 23,
+    "requiredTech": "Advanced Manufacturing",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[This Unit] heals [25] HP <once>"
+    ],
+    "civilopediaText": [
+      "Saria is represented as a durable, high-value Operator. This ruleset entry abstracts her defensive presence without adding a custom combat mechanic."
+    ]
+  },
+  {
+    "name": "SilverAsh",
+    "unitType": "Melee",
+    "cost": 205,
+    "movement": 3,
+    "strength": 24,
+    "requiredTech": "Advanced Computing",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[+1] Sight",
+      "[+15]% Strength"
+    ],
+    "civilopediaText": [
+      "SilverAsh is represented as a highly capable, late-game Operator with strong strategic value."
+    ]
+  },
+  {
+    "name": "Mountain",
+    "unitType": "Melee",
+    "cost": 175,
+    "movement": 3,
+    "strength": 21,
+    "requiredTech": "Advanced Manufacturing",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "Heal [10] damage if it kills an Unit"
+    ],
+    "civilopediaText": [
+      "Mountain is represented as a mobile, close-range Operator."
+    ]
+  },
+  {
+    "name": "Surtr",
+    "unitType": "Melee",
+    "cost": 220,
+    "movement": 3,
+    "strength": 26,
+    "requiredTech": "Advanced Energy Systems",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[This Unit] heals [100] HP <once>",
+      "[This Unit] gains the [Surtr's Immortality] status for [5] turn(s) <once>",
+      "[This Unit] is destroyed <upon losing the [Surtr's Immortality] status>"
+    ],
+    "civilopediaText": [
+      "Surtr is represented as a rare, high-impact late-game Operator."
+    ]
+  },
+  {
+    "name": "Blaze",
+    "unitType": "Melee",
+    "cost": 195,
+    "movement": 2,
+    "strength": 23,
+    "requiredTech": "Originium Engineering",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[+25]% Strength"
+    ],
+    "civilopediaText": [
+      "Blaze is represented as a resilient frontline Operator."
+    ]
+  },
+  {
+    "name": "Crownslayer",
+    "unitType": "Scout",
+    "cost": 165,
+    "movement": 4,
+    "strength": 17,
+    "requiredTech": "Telecommunications",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "[+1] Movement",
+      "Invisible to non-adjacent units"
+    ],
+    "civilopediaText": [
+      "Crownslayer is represented as a fast-moving specialist Operator."
+    ]
+  }
+]

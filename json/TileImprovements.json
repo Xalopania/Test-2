@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Farm",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Desert",
+      "Tundra"
+    ],
+    "techRequired": "Survival and Agriculture",
+    "food": 1,
+    "turnsToBuild": 5
+  },
+  {
+    "name": "Mine",
+    "terrainsCanBeBuiltOn": [
+      "Hill"
+    ],
+    "techRequired": "Basic Metallurgy",
+    "production": 1,
+    "turnsToBuild": 5
+  },
+  {
+    "name": "Quarry",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland",
+      "Desert",
+      "Tundra"
+    ],
+    "techRequired": "Basic Metallurgy",
+    "production": 1,
+    "turnsToBuild": 6
+  },
+  {
+    "name": "Trading Post",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Desert",
+      "Tundra"
+    ],
+    "techRequired": "Industrial Engineering",
+    "gold": 1,
+    "turnsToBuild": 6
+  },
+  {
+    "name": "Fishing Boats",
+    "terrainsCanBeBuiltOn": [],
+    "techRequired": "Survival and Agriculture",
+    "food": 1,
+    "turnsToBuild": 5
+  },
+  {
+    "name": "Camp",
+    "terrainsCanBeBuiltOn": [
+      "Forest",
+      "Tundra",
+      "Plains",
+      "Grassland"
+    ],
+    "techRequired": "Survival and Agriculture",
+    "gold": 1,
+    "turnsToBuild": 5
+  }
+]

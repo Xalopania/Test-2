@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Early Terra",
+    "iconRGB": [
+      160,
+      150,
+      125
+    ],
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0
+  },
+  {
+    "name": "Industrial Terra",
+    "iconRGB": [
+      174,
+      124,
+      83
+    ],
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0
+  },
+  {
+    "name": "Modern Terra",
+    "iconRGB": [
+      90,
+      145,
+      170
+    ],
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0
+  },
+  {
+    "name": "Advanced Terra",
+    "iconRGB": [
+      120,
+      110,
+      180
+    ],
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0
+  },
+  {
+    "name": "Future Terra",
+    "iconRGB": [
+      80,
+      175,
+      165
+    ],
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingGold": 0,
+    "startingCulture": 0
+  }
+]
